@@ -20,3 +20,7 @@ The following screen shots were created using synthetic "index maps" to show the
 
 <img width="400" alt="1.7.10 Palette" src="https://github.com/user-attachments/assets/4fcf186d-88db-417e-895c-f5d5de1f368f" />
 
+### Palette C
+
+<img width="400" alt="1.13.0 Palette" src="https://github.com/user-attachments/assets/90f1e2ba-1466-4d15-81a4-66692e15bc75" />
+
