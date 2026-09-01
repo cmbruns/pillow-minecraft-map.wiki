@@ -24,3 +24,10 @@ The following screen shots were created using synthetic "index maps" to show the
 
 <img width="400" alt="1.13.0 Palette" src="https://github.com/user-attachments/assets/90f1e2ba-1466-4d15-81a4-66692e15bc75" />
 
+### Palette D
+
+<img width="400" alt="1.16.5 Palette" src="https://github.com/user-attachments/assets/2646c5f8-b541-4e7e-aac7-7c6dc74ec7d5" />
+
+### Palette E
+
+<img width="400" alt="26.2 Palette" src="https://github.com/user-attachments/assets/1d833ec6-0a24-4834-82d4-c34e8bac3664" />
