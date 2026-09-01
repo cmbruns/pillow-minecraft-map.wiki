@@ -1,0 +1,17 @@
+## Five map color palettes
+
+Minecraft Beta 1.6 was the first version of Minecraft to have maps. These first maps could show up to 52 different colors. There are 56 palette IDs but the first 4 are transparent.
+
+| Palette | # Base Colors | # Palette IDs | First Version | Last Version | Begin Date | End Date |
+| ------- | ------------- | ------------- | ------------- | ------------ | ---------- | -------- |
+| A       | 14            | 56            | Beta 1.6      | 1.6.4        | May 2011   | Sep 2013 |
+| B       | 36            | 144           | 1.7           | 1.11.2       | Oct 2013   | Dec 2016 |
+| C       | 52            | 208           | 1.12          | 1.15.2       | Sep 2017   | Jan 2020 |
+| D       | 59            | 236           | 1.16          | 1.16.5       | Jun 2020   | Jan 2021 |
+| E       | 62            | 248           | 1.17          | > 26.2       | Jun 2021   | future   |
+
+The following screen shots were created using synthetic "index maps" to show the in-game palette colors.
+
+### Palette A
+
+<img width="400" alt="Beta 1.6 Palette" src="https://github.com/user-attachments/assets/dbcb32f4-34c9-40c3-94f0-a575f664d9be" />
