@@ -9,7 +9,7 @@ NBT Tags in maps by version
 | 1.11.2*   | no      | no     | Byte      | yes    | no     | yes   | yes      | yes*     | yes   | yes     | yes     | yes    | no       | B       |
 | 1.12.2*   | no      | no     | Byte      | yes    | no     | yes   | yes      | yes      | yes   | yes     | yes     | yes    | no       | C*      |
 | 1.13.0*   | yes*    | no     | Byte      | no*    | no     | yes   | yes      | yes      | no*   | yes     | yes     | yes    | yes*     | C       |
-| 1.14.3*   | yes*    | yes*   | Byte      | no     | yes*   | yes   | yes      | yes      | no    | yes     | yes     | yes    | yes      | C       |
+| 1.14.3*   | yes     | yes*   | Byte      | no     | yes*   | yes   | yes      | yes      | no    | yes     | yes     | yes    | yes      | C       |
 | 1.15.2    | yes     | yes    | Byte      | no     | yes    | yes   | yes      | yes      | no    | yes     | yes     | yes    | yes      | C      |
 | 1.16.5*   | yes     | yes    | String*   | no     | yes    | yes   | yes      | yes      | no    | yes     | yes     | yes    | yes      | D*      |
 | 1.17*     | yes     | yes    | String    | no     | yes    | yes   | yes      | yes      | no    | yes     | yes     | yes    | yes      | E*      |
