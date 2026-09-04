@@ -4,6 +4,7 @@ Release checklist
  * [ ] Update version in `pyproject.toml`
  * [ ] Commit changes and sync with origin
  * [ ] `cd pillow-minecraft-map`
+ * [ ] `rm dist/*`
  * [ ] `python -m build`
  * [ ] `twine check dist/*`
  * [ ] `twine upload dist/*`
