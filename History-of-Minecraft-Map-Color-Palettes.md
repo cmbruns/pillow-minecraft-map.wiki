@@ -14,7 +14,10 @@ The following screen shots were created using synthetic "index maps" to show the
 
 ### Palette A
 
+The limited palette in the oldest versions of Minecraft yields less color fidelity that in later versions
+
 <img width="400" alt="Beta 1.6 Palette" src="https://github.com/user-attachments/assets/dbcb32f4-34c9-40c3-94f0-a575f664d9be" />
+<img width="200" alt="2026-09-04_10 35 56" src="https://github.com/user-attachments/assets/c840f2d2-a114-4fea-b6e6-68fc24507851" />
 
 ### Palette B
 
