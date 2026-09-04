@@ -34,3 +34,4 @@ The limited palette in the oldest versions of Minecraft yields less color fideli
 ### Palette E
 
 <img width="400" alt="26.2 Palette" src="https://github.com/user-attachments/assets/1d833ec6-0a24-4834-82d4-c34e8bac3664" />
+<img width="200" alt="2026-09-04_10 43 19" src="https://github.com/user-attachments/assets/9bf203bd-aa53-43ff-b3b0-34cd29f221f1" />
